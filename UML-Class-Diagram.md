@@ -5,3 +5,6 @@ Changed the direction of a few arrows and the aggregation of the classes in Batt
 ### Proposed Class Structure
 Added Easy and Hard mode as children of Battleship Model
 ![404 ERROR](http://i.imgur.com/glGQR54.jpg)
+
+### Implemented Class Structure
+[Implemented UML](http://imgur.com/5j20EAv)
